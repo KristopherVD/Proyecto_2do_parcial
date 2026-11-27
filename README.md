@@ -1,1 +1,1 @@
-# Proyecto_2do_parcial
+# Reconstrucción 3D multivista · Parcial 2
