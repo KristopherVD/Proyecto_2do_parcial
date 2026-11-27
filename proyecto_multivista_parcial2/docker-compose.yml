@@ -1,0 +1,14 @@
+services:
+  reconstruction-api:
+    build: .
+    container_name: multiview-reconstruction-api
+    ports:
+      - "${API_PORT:-8000}:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      MAX_UPLOAD_FILES: "100"
+      MAX_UPLOAD_BYTES: "20971520"
+      MAX_IMAGE_SIZE: "2000"
+      DATA_ROOT: /app/data
+    restart: unless-stopped
